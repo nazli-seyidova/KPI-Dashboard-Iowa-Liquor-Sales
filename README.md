@@ -10,7 +10,11 @@ The Sales&Marketing team are looking for a dashboard to drill in to Sales, Profi
 - <a href= "https://github.com/nazli-seyidova/KPI-Dashboard-Iowa-Liquor-Sales/blob/main/Portfolio%20Project%201%20-%20Google%20Sheets%20-%20data.csv">Dataset</a>
 ## Process
 •	Verify data for any missing values and anomalies , and sort out the same.
+
 •	Made sure data is consistent and clean with respect to data types, data format and values used.
+
 •	Used calculated fields to create new fields in charts.
+
 •	Custom columns and conditional logic.
+
 •	Created report according to the questions asked.
