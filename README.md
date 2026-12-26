@@ -18,3 +18,9 @@ The Sales&Marketing team are looking for a dashboard to drill in to Sales, Profi
 •	Custom columns and conditional logic.
 
 •	Created report according to the questions asked.
+
+## Tools Used
+•	Bigquery
+•	SQL
+•	Looker Studio
+
