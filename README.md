@@ -7,4 +7,4 @@ HQ are looking for a KPI dashboard to track monthly Sales, Profit, and Bottle Pr
 The Sales&Marketing team are looking for a dashboard to drill in to Sales, Profit, and Bottle Cost on a more granular level with the ability to see on store, item, vendor, and category level per period. They are also interested in Charting sales on a Map of IOWA and having a mechanism to see Profit V Target profit on a Vendor, Category, and Item level.
 
 ##Dataset Used
-- <a href= "https://github.com/nazli-seyidova/KPI-Dashboard-Iowa-Liquor-Sales/blob/main/Portfolio%20Project%201%20-%20Google%20Sheets%20-%20data.csv"Dataset</a>
+- <a href= "https://github.com/nazli-seyidova/KPI-Dashboard-Iowa-Liquor-Sales/blob/main/Portfolio%20Project%201%20-%20Google%20Sheets%20-%20data.csv">Dataset</a>
