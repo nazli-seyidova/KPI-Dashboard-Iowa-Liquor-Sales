@@ -21,6 +21,8 @@ The Sales&Marketing team are looking for a dashboard to drill in to Sales, Profi
 
 ## Tools Used
 •	Bigquery
+
 •	SQL
+
 •	Looker Studio
 
