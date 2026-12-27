@@ -35,6 +35,7 @@ The Sales&Marketing team are looking for a dashboard to drill in to Sales, Profi
 •	Which category is contributing the highest to the profit
 
 ##Questions(KPIs)
+
 •	Compare total sales year on year with the previous year period.
 
 •	Compare total profit period on period with the previous period.
