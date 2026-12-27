@@ -27,6 +27,7 @@ The Sales&Marketing team are looking for a dashboard to drill in to Sales, Profi
 •	Looker Studio
 
 ## Questions(The detailed table)
+
 •	List top 10 items contributing to the sales in winter season
 
 •	Total highest selling category
