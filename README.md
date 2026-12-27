@@ -28,5 +28,7 @@ The Sales&Marketing team are looking for a dashboard to drill in to Sales, Profi
 
 ## Question(The detailed table)
 •	List top 10 items contributing to the sales in winter season
+
 •	Total highest selling category
+
 •	Which category is contributing the highest to the profit.
