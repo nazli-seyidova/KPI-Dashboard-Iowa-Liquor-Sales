@@ -26,9 +26,19 @@ The Sales&Marketing team are looking for a dashboard to drill in to Sales, Profi
 
 •	Looker Studio
 
-## Question(The detailed table)
+## Questions(The detailed table)
 •	List top 10 items contributing to the sales in winter season
 
 •	Total highest selling category
 
-•	Which category is contributing the highest to the profit.
+•	Which category is contributing the highest to the profit
+
+##Questions(KPIs)
+•	Compare total sales year on year with the previous year period.
+
+•	Compare total profit period on period with the previous period.
+
+•	Has the average profit per bottle in 1 March – 1 April, 2025 declined compared to the average bottle profit in the previous period?
+
+•	Did we achieve the target sales volume this year? What percentage of our target did we reach, or by how much did we fall short?
+
