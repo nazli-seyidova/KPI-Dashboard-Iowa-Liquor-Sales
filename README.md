@@ -46,5 +46,5 @@ The Sales&Marketing team are looking for a dashboard to drill in to Sales, Profi
 •	Did we achieve the target sales volume this year? What percentage of our target did we reach, or by how much did we fall short?
 
 ## Dashboard
+- <a href= "https://github.com/nazli-seyidova/KPI-Dashboard-Iowa-Liquor-Sales/blob/main/IOWA_Liquor_Sales.pdf">Dashboard</a>
 
-- <a href= "https://github.com/nazli-seyidova/KPI-Dashboard-Iowa-Liquor-Sales/blob/main/IOWA_Liquor_Sales.pdf">Dataset</a>
