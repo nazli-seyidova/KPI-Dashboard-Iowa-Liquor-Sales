@@ -62,6 +62,6 @@ The Sales&Marketing team are looking for a dashboard to drill in to Sales, Profi
   </tr>
   <tr>
     <td align="center"><img src="https://github.com/nazli-seyidova/KPI-Dashboard-Iowa-Liquor-Sales/blob/main/Sales%20KPI.PNG" width="400" height="180" alt="Table dash" /></td>
-    <td align="center"><img src="(https://github.com/nazli-seyidova/KPI-Dashboard-Iowa-Liquor-Sales/blob/main/Profit%20KPI.PNG)" width="400" height="180" alt="Detailed table dashboard" /></td>
+    <td align="center"><img src="https://github.com/nazli-seyidova/KPI-Dashboard-Iowa-Liquor-Sales/blob/main/Profit%20KPI.PNG" width="400" height="180" alt="Detailed table dashboard" /></td>
   </tr>
 </table>
