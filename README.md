@@ -53,5 +53,5 @@ The Sales&Marketing team are looking for a dashboard to drill in to Sales, Profi
 <img width="758" height="226" alt="Table dash" src="https://github.com/user-attachments/assets/617f9fc0-14b2-4e71-928c-284b4106a803" />
 | | |
 |:---:|:---:|
-| ![Table Chart1](Detailed table dash.png) | ![Table Chart2](Table Dash.png) |
-| **Table Chart1** | **Table Chart2** |
+| ![Table dash](Table%20dash.png) | ![Detailed table dashboard](Detailed%20table%20dashboard.png) |
+| **Table dash** | **Detailed table dashboard** |
