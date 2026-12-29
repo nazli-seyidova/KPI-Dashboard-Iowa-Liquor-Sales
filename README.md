@@ -57,7 +57,7 @@ The Sales&Marketing team are looking for a dashboard to drill in to Sales, Profi
 ## Slide 2: KPIs
 <table>
   <tr>
-    th align="center"></th>
+    th align="center"> </th>
     <th align="center">Compare total sales year on year with the previous year period</th>
     <th align="center">Compare total profit period on period with the previous period</th>
   </tr>
