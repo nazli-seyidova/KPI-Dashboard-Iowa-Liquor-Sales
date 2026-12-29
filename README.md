@@ -54,6 +54,10 @@ The Sales&Marketing team are looking for a dashboard to drill in to Sales, Profi
   <img src="https://github.com/nazli-seyidova/KPI-Dashboard-Iowa-Liquor-Sales/blob/main/Table%20dash.PNG" width="100%" alt="Detailed table dashboard" />
 </p>
 
+Did we achieve the targeted profit by the stores? How far are we from reaching the target, or by how much have we exceeded it?
+
+  <img src="https://github.com/nazli-seyidova/KPI-Dashboard-Iowa-Liquor-Sales/blob/main/Table_Geo_Chart.PNG" width="100%" alt="Table dash" />
+
 ## Slide 2: KPIs
 <table>
   <tr>
