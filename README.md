@@ -54,8 +54,6 @@ The Sales&Marketing team are looking for a dashboard to drill in to Sales, Profi
 | ![Table dash](Table%20dash.png) | ![Detailed table dashboard](Detailed%20table%20dashboard.png) |
 | **Table dash** | **Detailed table dashboard** |
 <p align="center">
-  <img src="<img width="766" height="228" alt="Detailed table dash" src="https://github.com/user-attachments/assets/bcebb75d-631a-4424-9975-104c073a4b13" />
-" width="48%" alt="Table dash" />
-  <img src="<img width="766" height="228" alt="Detailed table dash" src="https://github.com/user-attachments/assets/186cfc9c-485e-4d24-b980-68f4ae7249d3" />
-" width="48%" alt="Detailed table dashboard" />
+  <img src="https://github.com/nazli-seyidova/KPI-Dashboard-Iowa-Liquor-Sales/blob/main/Detailed%20table%20dash.PNG" width="48%" alt="Table dash" />
+  <img src="https://github.com/nazli-seyidova/KPI-Dashboard-Iowa-Liquor-Sales/blob/main/Table%20dash.PNG" width="48%" alt="Detailed table dashboard" />
 </p>
