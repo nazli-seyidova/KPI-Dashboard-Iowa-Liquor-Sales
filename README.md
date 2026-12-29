@@ -51,7 +51,7 @@ The Sales&Marketing team are looking for a dashboard to drill in to Sales, Profi
 ## Slide 1: Sales Dashboard Overview
 | | |
 |:---:|:---:|
-| ![Table dash](Table%20dash.png) | ![Detailed table dashboard](Detailed%20table%20dashboard.png) |
+| ![Table dash](https://github.com/nazli-seyidova/KPI-Dashboard-Iowa-Liquor-Sales/blob/main/Table%20dash.PNG) | ![Detailed table dashboard](https://github.com/nazli-seyidova/KPI-Dashboard-Iowa-Liquor-Sales/blob/main/Detailed%20table%20dash.PNG) |
 | **Table dash** | **Detailed table dashboard** |
 <p align="center">
   <img src="https://github.com/nazli-seyidova/KPI-Dashboard-Iowa-Liquor-Sales/blob/main/Detailed%20table%20dash.PNG" width="48%" alt="Table dash" />
