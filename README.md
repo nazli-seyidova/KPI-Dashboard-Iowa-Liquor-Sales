@@ -48,3 +48,5 @@ The Sales&Marketing team are looking for a dashboard to drill in to Sales, Profi
 ## Dashboard
 - <a href= "https://github.com/nazli-seyidova/KPI-Dashboard-Iowa-Liquor-Sales/blob/main/IOWA_Liquor_Sales.pdf">Dashboard</a>
 
+## Slide 1: List top 10 items contributing to the sales in winter season
+<img width="768" height="233" alt="Table Dashboard" src="https://github.com/user-attachments/assets/d42ed2ca-e696-44b6-832d-4465df0d3b3c" />
