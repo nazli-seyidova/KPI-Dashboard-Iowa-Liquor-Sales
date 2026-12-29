@@ -55,3 +55,7 @@ The Sales&Marketing team are looking for a dashboard to drill in to Sales, Profi
 </p>
 
 ## Slide 2: KPIs
+| | | |
+|:---:|:---:|:---:|
+| ![ ](https://github.com/nazli-seyidova/KPI-Dashboard-Iowa-Liquor-Sales/blob/main/Controls.PNG) | ![Total sales year on year with the previous year period](https://github.com/nazli-seyidova/KPI-Dashboard-Iowa-Liquor-Sales/blob/main/Sales%20KPI.PNG) | ![Total profit period on period with the previous period](https://github.com/nazli-seyidova/KPI-Dashboard-Iowa-Liquor-Sales/blob/main/Profit%20KPI.PNG) |
+| ** ** | **Total sales year on year with the previous year period** | **Total profit period on period with the previous period** |
