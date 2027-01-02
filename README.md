@@ -77,7 +77,7 @@ Did we achieve the targeted profit by the stores? How far are we from reaching t
     <th align="center">•	Did we achieve the target sales volume in 2025? What percentage of our target did we reach, or by how much did we fall short compared to the previous period(or the previous year)?</th>
   </tr>
   <tr>
-    <td align="center"><img src="https://github.com/nazli-seyidova/KPI-Dashboard-Iowa-Liquor-Sales/blob/main/Sales%20KPI.PNG" width="400" height="180" alt="Table dash" /></td>
-    <td align="center"><img src="https://github.com/nazli-seyidova/KPI-Dashboard-Iowa-Liquor-Sales/blob/main/Profit%20KPI.PNG" width="400" height="180" alt="Detailed table dashboard" /></td>
+    <td align="center"><img src="https://github.com/nazli-seyidova/KPI-Dashboard-Iowa-Liquor-Sales/blob/main/Bottle%20Profit%20KPI.PNG" width="400" height="180" alt="Table dash" /></td>
+    <td align="center"><img src="https://github.com/nazli-seyidova/KPI-Dashboard-Iowa-Liquor-Sales/blob/main/Sales%20KPI_2.PNG" width="400" height="180" alt="Detailed table dashboard" /></td>
   </tr>
 </table>
